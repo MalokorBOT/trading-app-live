@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Analisi SMC</title>
+  <!-- Installabile sulla schermata Home del telefono -->
+  <meta name="theme-color" content="#0f1216">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Analisi SMC">
+  <link rel="stylesheet" href="style.css">
+  <!-- Libreria del grafico: TradingView Lightweight Charts, versione fissata -->
+  <script src="https://unpkg.com/lightweight-charts@4.2.3/dist/lightweight-charts.standalone.production.js"></script>
+  <script src="config.js"></script>
+  <script src="published.js"></script>
+</head>
+<body>
+  <header>
+    <div class="group" id="symbols" role="group" aria-label="Strumento"></div>
+    <div class="group" id="tfs" role="group" aria-label="Timeframe"></div>
+    <div class="group" id="layers" role="group" aria-label="Livelli sul grafico"></div>
+    <div class="spacer"></div>
+    <div id="feed" class="pill" aria-live="polite">Connessione…</div>
+  </header>
+  <main>
+    <section id="chartwrap">
+      <div id="chart"></div>
+      <div id="legend"></div>
+      <div id="chartmsg" hidden></div>
+    </section>
+    <aside id="panel" aria-live="polite"></aside>
+  </main>
+  <footer>Analisi sperimentale su dati di un conto demo, pubblicata con qualche minuto di ritardo. Strategie senza vantaggio misurato: non è un servizio di segnali né una consulenza finanziaria.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
